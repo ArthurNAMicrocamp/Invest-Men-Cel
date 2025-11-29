@@ -1,0 +1,306 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Stack+Sans+Text:wght@200..700&display=swap');
+body{
+    background-color: rgb(43, 43, 43);
+    color: white;
+    font-family: 'Stack Sans Text';
+    overflow-x: hidden;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  color: #fff;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+a:hover {
+  transition: 0.7s;
+  color: #FFDA03;
+}
+
+img {
+    width: 100%;
+    border-radius: 5%;
+    margin-bottom: 25px;
+}
+
+header {
+    font-family: 'Poppins';
+    position: sticky;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background: #1818b6;
+    height: 8vh;
+    top: 0;
+}
+
+.texts {
+    line-height: 30px;
+    margin-bottom: 25px;
+}
+
+.logo {
+    text-align: center;
+    margin-bottom: 5px;
+    font-size: 30px;
+    letter-spacing: 4px;
+}
+
+.navlist {
+    display: flex;
+    list-style: none;
+}
+
+.navlist li {
+    letter-spacing: 2px;
+    margin-left: 90px;
+    padding: 15px;
+}
+
+/* puta que me pariu */
+
+.dropdown_L .sexyBtn{ /*só.. faz sentido, tá? */
+    font-size: 16px;
+    border: none;
+    outline: none;
+    color: white;
+    padding: 14px 16px;
+    background-color: inherit; 
+    font-family: inherit;
+    margin: 0;
+    cursor: pointer;
+
+    /* https://www.w3schools.com/howto/howto_css_dropdown_navbar.asp */
+}
+.sexyBtn .material-symbols-outlined{
+    position: relative;
+    top: 4.5px;
+}
+.dropdown_L .sexyBtn:hover{
+    color: #FFDA03;
+    transition: 0.7s;
+}
+.dropC{
+    display: none;
+    position: absolute;
+    background-color: #f9f9f9;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 1;
+}
+.dropC a{
+    float: none;
+   color: black;
+   padding: 12px 16px;
+   text-decoration: none;
+   display: block;
+   text-align: left;
+}
+.dropC a:hover{
+    background-color: #bfbfbf;
+}
+.dropdown_L:hover .dropC{
+    display: block;
+}
+
+
+
+main {
+    width: 40%;
+    margin-top: 25px;
+    margin-left: 28%;
+    font-size: 18px;
+}
+
+/* parte principal do site */
+
+main {
+    width: 40%;
+    margin-top: 25px;
+    margin-left: 28%;
+    font-size: 18px;
+}
+
+h1 {
+    font-size: 45px;
+    margin-bottom: 25px;
+}
+
+h2 {
+    color: #FFDA03;
+}
+
+.subtitle {
+    font-size: 15px;
+    color: gray;
+}
+
+.contato{
+    background-color: rgb(30, 30, 30);
+    width: 545px;
+    height: 400px;
+    margin-bottom: 30px;
+    justify-content: center;
+    border-radius: 5%;
+}
+.login-form {
+    display: flex;
+    flex-direction: column;
+}
+.login-form p{
+    color: gray;
+    font-style:italic;
+    font-size: 12px;
+    text-align: center;
+    margin: 15px;
+}
+.login-form input {
+    margin: 10px 0;
+    margin-left: 45px;
+    padding: 8px;
+    width: 440px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+.problema{
+    margin: 10px 0;
+    margin-left: 20px;
+    padding: 8px;
+    width: 480px;
+    height: 150px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+.Enviar{
+    font-family: 'Poppins';
+    margin-left: 235px;
+    border: none;
+    cursor: pointer;
+    padding: 12px;
+    border-radius: 5px;
+    background-color: #1818b6;
+    color: white;
+}
+.Enviar:hover{
+    background-color: #1011b1;
+    transition: 0.5s;
+}
+
+/* FIM DO SITE */
+
+.end{
+    background-color: rgb(30, 30, 30);
+    color: white;
+    height: 250px;
+    position: absolute;
+    left: 0;
+    width: 100%;
+    justify-content: space-around;
+    align-items: center;
+}
+.end .endP{
+    font-size: 12px;
+    font-family: inherit;
+    color: gray;
+    font-style: italic;
+    left: 20%;
+    position: relative;
+    
+    top: 10%;
+}
+.end .endP a{
+    color: gray;
+
+}
+.end .endP a:hover{
+    color: #FFDA03;
+}
+.end .logo{
+    position: relative;
+    left: 20%;
+    top: 10%;
+}
+
+/* newsletter no fim do site, ok? */
+
+.newsletter{
+    font-family: 'Poppins';
+    font-size: 1.2em;
+    color: WHITE;
+
+    position: relative;
+    left: 50%;
+    bottom: 10%;
+}
+.newsletter p{
+    font-family: inherit;
+    font-style: italic;
+    font-size: 0.6em;
+    color: gray;
+}
+.material-icons{
+  color: white;
+  padding: 10px;
+  border-radius: 5px;
+  background-color: #333;
+  z-index: 1;
+
+  position: relative;
+  left: 50%;
+  bottom: 8%;
+}
+.insiraEmail{
+    border: none;
+    border-radius: 2px;
+    height: 42px;
+
+    position: relative;
+    bottom: 11%;
+    left: 49.5%;
+}
+
+/* simbolozinhos */
+
+.fa{
+  padding: 14px;
+  font-size: 30px;
+  width: 1.2%;
+  text-align: center;
+  text-decoration: none;
+  border-radius: 100%;
+  margin-left: 5px;
+
+  position: relative;
+  left: 20.7%;
+}
+.fa:hover{
+  background-color: black;
+  color: white;
+  transition: 0.3s;
+}
+.fa-facebook{
+  background: #111111;
+  color: white;
+}
+.fa-twitter{
+  background: #111111;
+  color: white;
+}
+.fa-google{
+  background: #111111;
+  color: white;
+}
+.fa-linkedin{
+  background: #111111;
+  color: white;
+}
+.símbolozinhos{
+  position: relative;
+    bottom: 45%;
+}
